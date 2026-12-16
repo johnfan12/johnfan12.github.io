@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 338" width="780" height="338" role="img" aria-labelledby="title desc">
+  <title id="title">同样五年翻倍，平均浮盈差多少？</title>
+  <desc id="desc">从本金 100 元开始，五年后都变成 200 元。绿色面积代表相对于本金的累计浮盈随时间的积分。</desc>
+  <rect width="780" height="338" rx="12" fill="#f6f5ef"/>
+  <g font-family="Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <g font-size="22" font-weight="600" fill="#233c3a">
+      <text x="156" y="43">买入即翻倍</text>
+      <text x="396" y="43">匀速上涨</text>
+      <text x="636" y="43">最后一个月翻倍</text>
+    </g>
+    <path fill="#a9d9ca" d="M66 211V81H246V211Z M306 211L486 81V211Z M723 211V81H726V211Z"/>
+    <g stroke="#819590" fill="none" stroke-width="1.5">
+      <path d="M66 81H246 M306 81H486 M546 81H726" stroke-dasharray="5 5"/>
+      <path d="M66 211H246 M306 211H486 M546 211H726"/>
+    </g>
+    <path d="M66 211V81H246 M306 211L486 81 M546 211H723V81H726" stroke="#106857" stroke-width="4" fill="none" stroke-linejoin="round"/>
+    <g fill="#106857">
+      <circle cx="246" cy="81" r="5"/><circle cx="486" cy="81" r="5"/><circle cx="726" cy="81" r="5"/>
+    </g>
+    <g fill="#50635f" font-size="19">
+      <text x="33" y="88">200</text><text x="33" y="218">100</text>
+      <text x="156" y="256">平均浮盈</text>
+      <text x="396" y="256">平均浮盈</text>
+      <text x="636" y="256">平均浮盈</text>
+    </g>
+    <g fill="#106857" font-size="34" font-weight="bold">
+      <text x="156" y="302">≈ 100%</text>
+      <text x="396" y="302">50%</text>
+      <text x="636" y="302">≈ 1.67%</text>
+    </g>
+  </g>
+</svg>
