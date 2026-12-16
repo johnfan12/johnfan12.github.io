@@ -4,7 +4,6 @@ section: 投资
 permalink: /investment/time-average-return/
 excerpt: "大涨之后回头算年化，很容易忘记之前有多久没回本。试着算一算净值曲线和成本线之间的面积，看看 QQQ、VOO、SOX、SCHD、TQQQ 和 SOXL 的排名会怎么变。"
 ---
-
 2021 年底买入 100 美元的 TQQQ，拿到 2025 年底，账户里有 132.56 美元。四年赚了 32.56%，听起来还不错。
 
 可这四年里，**48 个月末有 40 个没回本**。最惨的那个月末，账户里只剩 20.91 美元。把四年间的账户价值按时间平均一下，也只有 68.47 美元。
@@ -74,9 +73,3 @@ TQQQ 的中位数最高，平均浮盈为负的却有 15 组。这里要分清�
 所以再看到一张漂亮的年化收益表，我会先看持有期间的平均余额，再看账户跌破本金时亏了多少、多久才回本。还要从历史高点往下看，跌得最狠的一次有多深，等了多久才涨回来。
 
 要是这笔钱有明确的使用日期，我最想知道的是，自己有没有时间等到那一天。
-
----
-
-**数据说明**　本文整理自一次与 ChatGPT 的讨论。表中数据沿用对话中的回测估算，未逐月独立复算。按美元计价，假设分红再投资，使用相邻月末复权净值做梯形积分，月内波动可能被遗漏。SOX 一栏采用费城半导体指数的总回报版本 XSOX，SOXL 的跟踪基准与它有差异。SOXL 部分月收益经过取整和年度校准，0.27% 只宜理解为接近零。
-
-原讨论引用了 [PortfoliosLab](https://portfolioslab.com/symbol/QQQ)、[Nasdaq](https://indexes.nasdaqomx.com/Index/Overview/XSOX)、[FRED](https://fred.stlouisfed.org/series/NASDAQXSOX)、[Quotelinks](https://www.quotelinks.com/chart/soxl.html) 和 [SumGrowth](https://www.sumgrowth.com/etf-profile/invest-in-SOXL-etf.html)。
